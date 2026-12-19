@@ -1,0 +1,61 @@
+rule,severity,scope,description
+OP_REMOVED,breaking,operation,Operation removed
+OP_ADDED,info,operation,Operation added
+OP_DEPRECATED,info,operation,Operation newly marked deprecated
+OPERATION_ID_CHANGED,warning,operation,operationId changed
+PARAM_ADDED_REQUIRED,breaking,parameter,Required parameter added
+PARAM_ADDED_OPTIONAL,info,parameter,Optional parameter added
+PARAM_REMOVED,warning,parameter,Parameter removed
+PARAM_BECAME_REQUIRED,breaking,parameter,Parameter became required
+PARAM_BECAME_OPTIONAL,info,parameter,Parameter became optional
+PARAM_TYPE_CHANGED,breaking,parameter,Parameter type changed
+PARAM_TYPE_WIDENED,info,parameter,Parameter type widened from integer to number
+PATH_PARAM_RENAMED,info,parameter,Path parameter renamed
+REQBODY_ADDED_REQUIRED,breaking,request,Required request body added
+REQBODY_ADDED_OPTIONAL,info,request,Optional request body added
+REQBODY_REMOVED,warning,request,Request body removed
+REQBODY_BECAME_REQUIRED,breaking,request,Request body became required
+REQBODY_BECAME_OPTIONAL,info,request,Request body became optional
+REQBODY_MEDIA_TYPE_REMOVED,breaking,request,Request media type removed
+REQBODY_MEDIA_TYPE_ADDED,info,request,Request media type added
+RESP_STATUS_REMOVED,breaking,response,Response status removed (severity is info when the status is not 2xx)
+RESP_STATUS_ADDED,info,response,Response status added
+RESP_MEDIA_TYPE_REMOVED,breaking,response,Response media type removed
+RESP_MEDIA_TYPE_ADDED,info,response,Response media type added
+SECURITY_ADDED,breaking,security,Operation went from open to secured
+SECURITY_REMOVED,info,security,Operation went from secured to open
+SECURITY_CHANGED,warning,security,Security alternatives changed
+REQ_PROP_ADDED_REQUIRED,breaking,request,Required property added
+RESP_PROP_ADDED_REQUIRED,info,response,Required property added
+REQ_PROP_ADDED_OPTIONAL,info,request,Optional property added
+RESP_PROP_ADDED_OPTIONAL,info,response,Optional property added
+REQ_PROP_REMOVED,warning,request,Property removed
+RESP_PROP_REMOVED,breaking,response,Property removed
+REQ_PROP_BECAME_REQUIRED,breaking,request,Property became required
+RESP_PROP_BECAME_REQUIRED,info,response,Property became required
+REQ_PROP_BECAME_OPTIONAL,info,request,Property became optional
+RESP_PROP_BECAME_OPTIONAL,breaking,response,Property became optional
+REQ_TYPE_CHANGED,breaking,request,Type changed
+RESP_TYPE_CHANGED,breaking,response,Type changed
+REQ_TYPE_WIDENED,info,request,Type widened from integer to number
+RESP_TYPE_NARROWED,info,response,Type narrowed from number to integer
+REQ_ENUM_VALUE_ADDED,info,request,Enum value added
+RESP_ENUM_VALUE_ADDED,warning,response,Enum value added
+REQ_ENUM_VALUE_REMOVED,breaking,request,Enum value removed
+RESP_ENUM_VALUE_REMOVED,info,response,Enum value removed
+REQ_ENUM_CONSTRAINT_ADDED,breaking,request,Enum constraint added
+RESP_ENUM_CONSTRAINT_ADDED,info,response,Enum constraint added
+REQ_ENUM_CONSTRAINT_REMOVED,info,request,Enum constraint removed
+RESP_ENUM_CONSTRAINT_REMOVED,warning,response,Enum constraint removed
+REQ_RANGE_TIGHTENED,breaking,request,Range bound tightened
+RESP_RANGE_TIGHTENED,info,response,Range bound tightened
+REQ_RANGE_LOOSENED,info,request,Range bound loosened
+RESP_RANGE_LOOSENED,breaking,response,Range bound loosened
+REQ_NULLABLE_ADDED,info,request,Nullable added
+RESP_NULLABLE_ADDED,breaking,response,Nullable added
+REQ_NULLABLE_REMOVED,breaking,request,Nullable removed
+RESP_NULLABLE_REMOVED,info,response,Nullable removed
+REQ_VARIANT_ADDED,info,request,oneOf/anyOf variant added
+RESP_VARIANT_ADDED,warning,response,oneOf/anyOf variant added
+REQ_VARIANT_REMOVED,breaking,request,oneOf/anyOf variant removed
+RESP_VARIANT_REMOVED,info,response,oneOf/anyOf variant removed

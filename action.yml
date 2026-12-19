@@ -1,0 +1,32 @@
+name: contract-diff
+description: Detect breaking changes between two OpenAPI specs.
+inputs:
+  old:
+    description: Path to the old spec
+    required: true
+  new:
+    description: Path to the new spec
+    required: true
+  fail-on:
+    description: breaking, warning or none
+    default: breaking
+  ignore:
+    description: Space-separated rule ids to ignore
+    default: ""
+  baseline:
+    description: Path to a baseline file
+    default: ""
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v7
+      with:
+        python-version: "3.12"
+    - run: python -m pip install "${{ github.action_path }}"
+      shell: bash
+    - run: |
+        args=()
+        for r in ${{ inputs.ignore }}; do args+=(--ignore "$r"); done
+        if [ -n "${{ inputs.baseline }}" ]; then args+=(--baseline "${{ inputs.baseline }}"); fi
+        contractdiff diff "${{ inputs.old }}" "${{ inputs.new }}" --format github --fail-on "${{ inputs.fail-on }}" "${args[@]}"
+      shell: bash
